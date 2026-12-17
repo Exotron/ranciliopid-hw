@@ -1,0 +1,5 @@
+(version 1)
+# Only HS1 mounting holes may occupy the heatsink keepout.
+(rule "SK68 - Montagebereich ohne Kupferpads"
+  (condition "A.Type == 'Pad' && A.intersectsArea('SK68 - Montagebereich') && !(A.memberOfFootprint('HS1') && A.Pad_Type == 'NPTH, mechanical')")
+  (constraint disallow pad))

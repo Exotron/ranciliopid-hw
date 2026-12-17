@@ -1,0 +1,10 @@
+#VRML V2.0 utf8
+# Space claim only. Dimensions in 0.1 inch. No machining details.
+Transform { translation 9.055118 -19.685039 0.787402 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 18.110236 39.370079 1.574803}}]}
+Transform { translation 0.984252 -19.685039 6.889764 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 1.968504 39.370079 10.629921}}]}
+Transform { translation 17.125984 -19.685039 7.283465 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 1.968504 39.370079 11.417323}}]}
+Transform { translation 3.858268 -19.685039 6.889764 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 0.629921 39.370079 10.629921}}]}
+Transform { translation 6.614173 -19.685039 6.889764 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 0.629921 39.370079 10.629921}}]}
+Transform { translation 9.370079 -19.685039 6.889764 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 0.629921 39.370079 10.629921}}]}
+Transform { translation 12.125984 -19.685039 6.889764 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 0.629921 39.370079 10.629921}}]}
+Transform { translation 14.881890 -19.685039 6.889764 children [Shape { appearance Appearance {material Material {diffuseColor 0.17 0.21 0.25}} geometry Box {size 0.629921 39.370079 10.629921}}]}

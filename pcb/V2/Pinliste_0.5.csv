@@ -1,0 +1,501 @@
+﻿Referenz;Bauteil;Pin;Netz gemäß KiCad;Bestückungsstatus;Footprint
+C101;10u X7R;1;V5;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C101;10u X7R;2;GND;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C102;22u X7R;1;V33;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C102;22u X7R;2;GND;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C103;10u ESP;1;V33;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C103;10u ESP;2;GND;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C104;100n;1;V33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C104;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C105;1u;1;EN;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C105;1u;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C106;100n;1;V33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C106;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C107;100n AVIN;1;V5;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C107;100n AVIN;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C108;3n3 SS;1;/01   /   ESP32-S3   +   Versorgung/SS33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C108;3n3 SS;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C301;DNP / RC TBD;1;/03   /   Drei Lastkanäle   •   230 VAC/RCVALVE;DNP;Capacitor_THT:C_Rect_L16.5mm_W10.7mm_P15.00mm_MKT
+C301;DNP / RC TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/LVALVE;DNP;Capacitor_THT:C_Rect_L16.5mm_W10.7mm_P15.00mm_MKT
+C302;DNP / RC TBD;1;/03   /   Drei Lastkanäle   •   230 VAC/RCPUMP;DNP;Capacitor_THT:C_Rect_L16.5mm_W10.7mm_P15.00mm_MKT
+C302;DNP / RC TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/LPUMP;DNP;Capacitor_THT:C_Rect_L16.5mm_W10.7mm_P15.00mm_MKT
+C409;100n;1;/04   /   Tropfgitter   +   Sensorik/BGL;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C409;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C410;100n;1;V33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C410;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C411;10u;1;V33;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C411;10u;2;GND;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C412;10n;1;/04   /   Tropfgitter   +   Sensorik/PL;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C412;10n;2;/04   /   Tropfgitter   +   Sensorik/ML;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C413;100n;1;/04   /   Tropfgitter   +   Sensorik/BGR;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C413;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C414;100n;1;V33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C414;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C415;10u;1;V33;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C415;10u;2;GND;Entwurf;Capacitor_SMD:C_1210_3225Metric
+C416;10n;1;/04   /   Tropfgitter   +   Sensorik/PR;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C416;10n;2;/04   /   Tropfgitter   +   Sensorik/MR;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C417;100n;1;V33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C417;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C418;100n;1;/04   /   Tropfgitter   +   Sensorik/PRESS;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C418;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C519;100n;1;V33;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C519;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C601;100n;1;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C601;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C602;1u X7R;1;V5;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C602;1u X7R;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C603;100n;1;/06   /   USB-Service und Sensorversorgung/V5S;Entwurf;Capacitor_SMD:C_0805_2012Metric
+C603;100n;2;GND;Entwurf;Capacitor_SMD:C_0805_2012Metric
+D201;1N4007;1;V5;Entwurf;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+D201;1N4007;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/COIL;Entwurf;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+D503;SS14;1;V5;Entwurf;Diode_SMD:D_SMA
+D503;SS14;2;/05   /   Bedienung   +   Zubehör/FAN_K;Entwurf;Diode_SMD:D_SMA
+D601;USBLC6-2SC6;1;/06   /   USB-Service und Sensorversorgung/UM;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+D601;USBLC6-2SC6;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+D601;USBLC6-2SC6;3;/06   /   USB-Service und Sensorversorgung/UP;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+D601;USBLC6-2SC6;4;/06   /   USB-Service und Sensorversorgung/UP;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+D601;USBLC6-2SC6;5;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+D601;USBLC6-2SC6;6;/06   /   USB-Service und Sensorversorgung/UM;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+F1;PTC / TBD;1;/01   /   ESP32-S3   +   Versorgung/VIN;Entwurf;
+F1;PTC / TBD;2;V5;Entwurf;
+F2;TBD / 250 VAC;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/NA;Entwurf;
+F2;TBD / 250 VAC;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/LF;Entwurf;
+J100;USB-C Service;A1;GND;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A4;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A5;/06   /   USB-Service und Sensorversorgung/CC1;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A6;/06   /   USB-Service und Sensorversorgung/UP;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A7;/06   /   USB-Service und Sensorversorgung/UM;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A8;unconnected-(J100-SBU1-PadA8);Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A9;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B1;GND;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B4;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B5;/06   /   USB-Service und Sensorversorgung/CC2;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B6;/06   /   USB-Service und Sensorversorgung/UP;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B7;/06   /   USB-Service und Sensorversorgung/UM;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B8;unconnected-(J100-SBU2-PadB8);Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B9;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;S1;GND;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;A12;GND;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J100;USB-C Service;B12;GND;Entwurf;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+J101;RS-15-5;1;/01   /   ESP32-S3   +   Versorgung/VIN;Entwurf;Connector_JST:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal
+J101;RS-15-5;2;GND;Entwurf;Connector_JST:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal
+J102;UART 3V3;1;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J102;UART 3V3;2;/01   /   ESP32-S3   +   Versorgung/TX;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J102;UART 3V3;3;/01   /   ESP32-S3   +   Versorgung/RX;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J103;I2C;1;GND;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J103;I2C;2;V33;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J103;I2C;3;SDA;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J103;I2C;4;SCL;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;1;V5;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;2;GND;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;3;/01   /   ESP32-S3   +   Versorgung/SCK;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;4;/01   /   ESP32-S3   +   Versorgung/MOSI;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;5;/01   /   ESP32-S3   +   Versorgung/CS;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;6;/01   /   ESP32-S3   +   Versorgung/DC;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;7;/01   /   ESP32-S3   +   Versorgung/TFT_RST;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;8;/01   /   ESP32-S3   +   Versorgung/BL;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;9;SDA;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;10;SCL;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;11;GND;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J104;TFT SPI / Touch;12;V33;Entwurf;Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical
+J105;PWM 3V3;1;/01   /   ESP32-S3   +   Versorgung/PWM;Entwurf;Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical
+J105;PWM 3V3;2;GND;Entwurf;Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical
+J206;Netz 230 VAC;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/NA;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J206;Netz 230 VAC;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/NB;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J207;Test SELV;1;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J207;Test SELV;2;ZPOS;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J207;Test SELV;3;ZNEG;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J308;Heizung;1;/03   /   Drei Lastkanäle   •   230 VAC/LHEAT;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J308;Heizung;2;LB;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J309;Magnetventil;1;/03   /   Drei Lastkanäle   •   230 VAC/LVALVE;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J309;Magnetventil;2;LB;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J310;Pumpe;1;/03   /   Drei Lastkanäle   •   230 VAC/LPUMP;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J310;Pumpe;2;LB;Entwurf;Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal
+J411;Brücke L;1;V33;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J411;Brücke L;2;GND;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J411;Brücke L;3;/04   /   Tropfgitter   +   Sensorik/PL;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J411;Brücke L;4;/04   /   Tropfgitter   +   Sensorik/ML;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J412;TSIC 306 / 3V3;1;V33;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J412;TSIC 306 / 3V3;2;TSIC1;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J412;TSIC 306 / 3V3;3;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J413;Brücke R;1;V33;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J413;Brücke R;2;GND;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J413;Brücke R;3;/04   /   Tropfgitter   +   Sensorik/PR;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J413;Brücke R;4;/04   /   Tropfgitter   +   Sensorik/MR;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J414;TSIC 306 / 3V3;1;V33;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J414;TSIC 306 / 3V3;2;TSIC2;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J414;TSIC 306 / 3V3;3;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J415;Druck / 5V;1;/06   /   USB-Service und Sensorversorgung/V5S;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J415;Druck / 5V;2;RAW;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J415;Druck / 5V;3;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J416;NTC SK68 10k;1;/04   /   Tropfgitter   +   Sensorik/NTC;Entwurf;Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical
+J416;NTC SK68 10k;2;GND;Entwurf;Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical
+J417;ADC 0–3V3;1;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J417;ADC 0–3V3;2;/04   /   Tropfgitter   +   Sensorik/AUX1;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J417;ADC 0–3V3;3;/04   /   Tropfgitter   +   Sensorik/AUX2;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J418;Flow OC;1;/06   /   USB-Service und Sensorversorgung/V5S;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J418;Flow OC;2;GND;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J418;Flow OC;3;FLOW;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J419;Tank I2C;1;V33;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J419;Tank I2C;2;GND;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J419;Tank I2C;3;SDA;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J419;Tank I2C;4;SCL;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J520;Schalter;1;GND;Entwurf;Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical
+J520;Schalter;2;/05   /   Bedienung   +   Zubehör/MAIN;Entwurf;Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical
+J520;Schalter;3;/05   /   Bedienung   +   Zubehör/BREW;Entwurf;Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical
+J520;Schalter;4;/05   /   Bedienung   +   Zubehör/WATER;Entwurf;Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical
+J520;Schalter;5;/05   /   Bedienung   +   Zubehör/STEAM;Entwurf;Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical
+J521;Encoder;1;GND;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J521;Encoder;2;/05   /   Bedienung   +   Zubehör/ENC_A;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J521;Encoder;3;/05   /   Bedienung   +   Zubehör/ENC_B;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J521;Encoder;4;/05   /   Bedienung   +   Zubehör/ENC_SW;Entwurf;Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+J522;Reserve;1;GND;Entwurf;Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical
+J522;Reserve;2;/05   /   Bedienung   +   Zubehör/AUX_IN;Entwurf;Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical
+J523;LED extern mit R;1;V5;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J523;LED extern mit R;2;/05   /   Bedienung   +   Zubehör/LED1_K;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J523;LED extern mit R;3;/05   /   Bedienung   +   Zubehör/LED2_K;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J524;Licht / Lüfter;1;V5;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J524;Licht / Lüfter;2;/05   /   Bedienung   +   Zubehör/CUP_K;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J524;Licht / Lüfter;3;/05   /   Bedienung   +   Zubehör/FAN_K;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J525;Reserve 5V;1;V5;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J525;Reserve 5V;2;/05   /   Bedienung   +   Zubehör/OUT1_K;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+J525;Reserve 5V;3;/05   /   Bedienung   +   Zubehör/OUT2_K;Entwurf;Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical
+K1;Finder 40.52 / 5V;11;/02   /   Hauptfreigabe   +   Netzsynchronisation/LF;Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;12;unconnected-(K1-Pad12);Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;14;LA;Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;21;/02   /   Hauptfreigabe   +   Netzsynchronisation/NB;Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;22;unconnected-(K1-Pad22);Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;24;LB;Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;A1;V5;Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+K1;Finder 40.52 / 5V;A2;/02   /   Hauptfreigabe   +   Netzsynchronisation/COIL;Entwurf;Relay_THT:Relay_DPDT_Finder_40.52
+L101;2u2 XFL4020-222;1;/01   /   ESP32-S3   +   Versorgung/SW33;Entwurf;Inductor_SMD:L_Coilcraft_XxL4020
+L101;2u2 XFL4020-222;2;V33;Entwurf;Inductor_SMD:L_Coilcraft_XxL4020
+Q1;BTA12-800CW;1;/03   /   Drei Lastkanäle   •   230 VAC/LHEAT;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q1;BTA12-800CW;2;LA;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q1;BTA12-800CW;3;/03   /   Drei Lastkanäle   •   230 VAC/GHEAT;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q2;BTA12-800CW;1;/03   /   Drei Lastkanäle   •   230 VAC/LVALVE;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q2;BTA12-800CW;2;LA;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q2;BTA12-800CW;3;/03   /   Drei Lastkanäle   •   230 VAC/GVALVE;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q201;AO3400A;1;ARM;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q201;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q201;AO3400A;3;/02   /   Hauptfreigabe   +   Netzsynchronisation/COIL;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q3;BTA12-800CW;1;/03   /   Drei Lastkanäle   •   230 VAC/LPUMP;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q3;BTA12-800CW;2;LA;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q3;BTA12-800CW;3;/03   /   Drei Lastkanäle   •   230 VAC/GPUMP;Entwurf;Package_TO_SOT_THT:TO-220-3_Vertical
+Q302;AO3400A;1;HEAT;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q302;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q302;AO3400A;3;/03   /   Drei Lastkanäle   •   230 VAC/KHEAT;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q303;AO3400A;1;VALVE;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q303;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q303;AO3400A;3;/03   /   Drei Lastkanäle   •   230 VAC/KVALVE;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q304;AO3400A;1;PUMP;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q304;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q304;AO3400A;3;/03   /   Drei Lastkanäle   •   230 VAC/KPUMP;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q505;AO3400A;1;/05   /   Bedienung   +   Zubehör/LED1;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q505;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q505;AO3400A;3;/05   /   Bedienung   +   Zubehör/LED1_K;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q506;AO3400A;1;/05   /   Bedienung   +   Zubehör/LED2;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q506;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q506;AO3400A;3;/05   /   Bedienung   +   Zubehör/LED2_K;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q507;AO3400A;1;/05   /   Bedienung   +   Zubehör/CUP;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q507;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q507;AO3400A;3;/05   /   Bedienung   +   Zubehör/CUP_K;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q508;AO3400A;1;/05   /   Bedienung   +   Zubehör/FAN;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q508;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q508;AO3400A;3;/05   /   Bedienung   +   Zubehör/FAN_K;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q509;AO3400A;1;/05   /   Bedienung   +   Zubehör/OUT1;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q509;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q509;AO3400A;3;/05   /   Bedienung   +   Zubehör/OUT1_K;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q510;AO3400A;1;/05   /   Bedienung   +   Zubehör/OUT2;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q510;AO3400A;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q510;AO3400A;3;/05   /   Bedienung   +   Zubehör/OUT2_K;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q601;2N7002;1;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q601;2N7002;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23
+Q601;2N7002;3;USB_N;Entwurf;Package_TO_SOT_SMD:SOT-23
+R101;10k;1;EN;Entwurf;Resistor_SMD:R_0805_2012Metric
+R101;10k;2;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R102;10k;1;/01   /   ESP32-S3   +   Versorgung/BOOT;Entwurf;Resistor_SMD:R_0805_2012Metric
+R102;10k;2;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R103;5k1;1;/06   /   USB-Service und Sensorversorgung/CC1;Entwurf;Resistor_SMD:R_0805_2012Metric
+R103;5k1;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R104;5k1;1;/06   /   USB-Service und Sensorversorgung/CC2;Entwurf;Resistor_SMD:R_0805_2012Metric
+R104;5k1;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R105;22R;1;/06   /   USB-Service und Sensorversorgung/UM;Entwurf;Resistor_SMD:R_0805_2012Metric
+R105;22R;2;DM;Entwurf;Resistor_SMD:R_0805_2012Metric
+R106;22R;1;/06   /   USB-Service und Sensorversorgung/UP;Entwurf;Resistor_SMD:R_0805_2012Metric
+R106;22R;2;DP;Entwurf;Resistor_SMD:R_0805_2012Metric
+R107;100k;1;/06   /   USB-Service und Sensorversorgung/VBUS;Entwurf;Resistor_SMD:R_0805_2012Metric
+R107;100k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R108;4k7;1;SDA;Entwurf;Resistor_SMD:R_0805_2012Metric
+R108;4k7;2;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R109;4k7;1;SCL;Entwurf;Resistor_SMD:R_0805_2012Metric
+R109;4k7;2;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R110;47k;1;/01   /   ESP32-S3   +   Versorgung/CS;Entwurf;Resistor_SMD:R_0805_2012Metric
+R110;47k;2;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R111;47k;1;/01   /   ESP32-S3   +   Versorgung/BL;Entwurf;Resistor_SMD:R_0805_2012Metric
+R111;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R112;47k;1;/01   /   ESP32-S3   +   Versorgung/PWM;Entwurf;Resistor_SMD:R_0805_2012Metric
+R112;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R215;47k;1;ARM;Entwurf;Resistor_SMD:R_0805_2012Metric
+R215;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R217;15k / 1W FR;1;LA;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R217;15k / 1W FR;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZA;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R218;15k / 1W FR;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZA;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R218;15k / 1W FR;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZB;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R219;15k / 1W FR;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZB;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R219;15k / 1W FR;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZC;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R220;15k / 1W FR;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZC;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R220;15k / 1W FR;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZD;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R221;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R221;10k;2;ZPOS;Entwurf;Resistor_SMD:R_0805_2012Metric
+R222;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R222;10k;2;ZNEG;Entwurf;Resistor_SMD:R_0805_2012Metric
+R323;47k;1;HEAT;Entwurf;Resistor_SMD:R_0805_2012Metric
+R323;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R324;390R;1;V5;Entwurf;Resistor_SMD:R_0805_2012Metric
+R324;390R;2;/03   /   Drei Lastkanäle   •   230 VAC/AHEAT;Entwurf;Resistor_SMD:R_0805_2012Metric
+R325;360R / 1W pulse;1;/03   /   Drei Lastkanäle   •   230 VAC/THEAT;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R325;360R / 1W pulse;2;/03   /   Drei Lastkanäle   •   230 VAC/GHEAT;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R326;330R / TBD;1;/03   /   Drei Lastkanäle   •   230 VAC/GHEAT;Entwurf;Resistor_SMD:R_1206_3216Metric
+R326;330R / TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/LHEAT;Entwurf;Resistor_SMD:R_1206_3216Metric
+R327;47k;1;VALVE;Entwurf;Resistor_SMD:R_0805_2012Metric
+R327;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R328;390R;1;V5;Entwurf;Resistor_SMD:R_0805_2012Metric
+R328;390R;2;/03   /   Drei Lastkanäle   •   230 VAC/AVALVE;Entwurf;Resistor_SMD:R_0805_2012Metric
+R329;360R / 1W pulse;1;/03   /   Drei Lastkanäle   •   230 VAC/TVALVE;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R329;360R / 1W pulse;2;/03   /   Drei Lastkanäle   •   230 VAC/GVALVE;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R330;330R / TBD;1;/03   /   Drei Lastkanäle   •   230 VAC/GVALVE;Entwurf;Resistor_SMD:R_1206_3216Metric
+R330;330R / TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/LVALVE;Entwurf;Resistor_SMD:R_1206_3216Metric
+R331;47k;1;PUMP;Entwurf;Resistor_SMD:R_0805_2012Metric
+R331;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R332;390R;1;V5;Entwurf;Resistor_SMD:R_0805_2012Metric
+R332;390R;2;/03   /   Drei Lastkanäle   •   230 VAC/APUMP;Entwurf;Resistor_SMD:R_0805_2012Metric
+R333;360R / 1W pulse;1;/03   /   Drei Lastkanäle   •   230 VAC/TPUMP;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R333;360R / 1W pulse;2;/03   /   Drei Lastkanäle   •   230 VAC/GPUMP;Entwurf;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R334;330R / TBD;1;/03   /   Drei Lastkanäle   •   230 VAC/GPUMP;Entwurf;Resistor_SMD:R_1206_3216Metric
+R334;330R / TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/LPUMP;Entwurf;Resistor_SMD:R_1206_3216Metric
+R335;DNP / Impuls TBD;1;LA;DNP;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R335;DNP / Impuls TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/RCVALVE;DNP;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R336;DNP / Impuls TBD;1;LA;DNP;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R336;DNP / Impuls TBD;2;/03   /   Drei Lastkanäle   •   230 VAC/RCPUMP;DNP;Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal
+R435;47k;1;CL;Entwurf;Resistor_SMD:R_0805_2012Metric
+R435;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R436;47k;1;CR;Entwurf;Resistor_SMD:R_0805_2012Metric
+R436;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R437;10k 0.1%;1;RAW;Entwurf;Resistor_SMD:R_0805_2012Metric
+R437;10k 0.1%;2;/04   /   Tropfgitter   +   Sensorik/PRESS;Entwurf;Resistor_SMD:R_0805_2012Metric
+R438;15k 0.1%;1;/04   /   Tropfgitter   +   Sensorik/PRESS;Entwurf;Resistor_SMD:R_0805_2012Metric
+R438;15k 0.1%;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R439;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R439;10k;2;/04   /   Tropfgitter   +   Sensorik/NTC;Entwurf;Resistor_SMD:R_0805_2012Metric
+R440;4k7;1;FLOW;Entwurf;Resistor_SMD:R_0805_2012Metric
+R440;4k7;2;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R541;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R541;10k;2;/05   /   Bedienung   +   Zubehör/MAIN;Entwurf;Resistor_SMD:R_0805_2012Metric
+R542;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R542;10k;2;/05   /   Bedienung   +   Zubehör/BREW;Entwurf;Resistor_SMD:R_0805_2012Metric
+R543;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R543;10k;2;/05   /   Bedienung   +   Zubehör/WATER;Entwurf;Resistor_SMD:R_0805_2012Metric
+R544;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R544;10k;2;/05   /   Bedienung   +   Zubehör/STEAM;Entwurf;Resistor_SMD:R_0805_2012Metric
+R545;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R545;10k;2;/05   /   Bedienung   +   Zubehör/ENC_A;Entwurf;Resistor_SMD:R_0805_2012Metric
+R546;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R546;10k;2;/05   /   Bedienung   +   Zubehör/ENC_B;Entwurf;Resistor_SMD:R_0805_2012Metric
+R547;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R547;10k;2;/05   /   Bedienung   +   Zubehör/ENC_SW;Entwurf;Resistor_SMD:R_0805_2012Metric
+R548;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R548;10k;2;/05   /   Bedienung   +   Zubehör/AUX_IN;Entwurf;Resistor_SMD:R_0805_2012Metric
+R549;47k;1;/05   /   Bedienung   +   Zubehör/LED1;Entwurf;Resistor_SMD:R_0805_2012Metric
+R549;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R550;47k;1;/05   /   Bedienung   +   Zubehör/LED2;Entwurf;Resistor_SMD:R_0805_2012Metric
+R550;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R551;47k;1;/05   /   Bedienung   +   Zubehör/CUP;Entwurf;Resistor_SMD:R_0805_2012Metric
+R551;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R552;47k;1;/05   /   Bedienung   +   Zubehör/FAN;Entwurf;Resistor_SMD:R_0805_2012Metric
+R552;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R553;47k;1;/05   /   Bedienung   +   Zubehör/OUT1;Entwurf;Resistor_SMD:R_0805_2012Metric
+R553;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R554;47k;1;/05   /   Bedienung   +   Zubehör/OUT2;Entwurf;Resistor_SMD:R_0805_2012Metric
+R554;47k;2;GND;Entwurf;Resistor_SMD:R_0805_2012Metric
+R601;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R601;10k;2;USB_N;Entwurf;Resistor_SMD:R_0805_2012Metric
+R602;10k;1;V33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R602;10k;2;PG33;Entwurf;Resistor_SMD:R_0805_2012Metric
+R603;100R;1;/06   /   USB-Service und Sensorversorgung/QOD5;Entwurf;Resistor_SMD:R_0805_2012Metric
+R603;100R;2;/06   /   USB-Service und Sensorversorgung/V5S;Entwurf;Resistor_SMD:R_0805_2012Metric
+RV1;TMOV 275 VAC / TBD;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/LF;Entwurf;
+RV1;TMOV 275 VAC / TBD;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/NB;Entwurf;
+SW1;EN;1;EN;Entwurf;Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+SW1;EN;2;GND;Entwurf;Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+SW2;BOOT;1;/01   /   ESP32-S3   +   Versorgung/BOOT;Entwurf;Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+SW2;BOOT;2;GND;Entwurf;Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+U101;ESP32-S3-WROOM-1U-N16R8;1;GND;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;2;V33;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;3;EN;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;4;HEAT;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;5;VALVE;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;6;PUMP;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;7;ARM;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;8;SDA;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;9;SCL;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;10;ZPOS;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;11;ZNEG;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;12;/01   /   ESP32-S3   +   Versorgung/SCK;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;13;DM;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;14;DP;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;15;unconnected-(U101-IO3-Pad15);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;16;unconnected-(U101-IO46-Pad16);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;17;/01   /   ESP32-S3   +   Versorgung/MOSI;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;18;/01   /   ESP32-S3   +   Versorgung/CS;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;19;/01   /   ESP32-S3   +   Versorgung/DC;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;20;/01   /   ESP32-S3   +   Versorgung/TFT_RST;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;21;/01   /   ESP32-S3   +   Versorgung/BL;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;22;TSIC1;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;23;TSIC2;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;24;/01   /   ESP32-S3   +   Versorgung/PWM;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;25;unconnected-(U101-IO48-Pad25);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;26;unconnected-(U101-IO45-Pad26);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;27;/01   /   ESP32-S3   +   Versorgung/BOOT;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;28;unconnected-(U101-IO35-Pad28);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;29;unconnected-(U101-IO36-Pad29);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;30;unconnected-(U101-IO37-Pad30);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;31;FLOW;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;32;DL;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;33;CL;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;34;DR;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;35;CR;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;36;/01   /   ESP32-S3   +   Versorgung/RX;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;37;/01   /   ESP32-S3   +   Versorgung/TX;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;38;USB_N;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;39;unconnected-(U101-IO1-Pad39);Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;40;GND;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U101;ESP32-S3-WROOM-1U-N16R8;41;GND;Entwurf;RF_Module:ESP32-S3-WROOM-1U
+U102;TPS62142RGTR;1;/01   /   ESP32-S3   +   Versorgung/SW33;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;2;/01   /   ESP32-S3   +   Versorgung/SW33;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;3;/01   /   ESP32-S3   +   Versorgung/SW33;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;4;PG33;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;5;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;6;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;7;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;8;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;9;/01   /   ESP32-S3   +   Versorgung/SS33;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;10;V5;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;11;V5;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;12;V5;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;13;V5;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;14;V33;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;15;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;16;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U102;TPS62142RGTR;17;GND;Entwurf;Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias
+U103;MB85RC256V / 0x50;1;GND;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;2;GND;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;3;GND;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;4;GND;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;5;SDA;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;6;SCL;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;7;GND;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U103;MB85RC256V / 0x50;8;V33;Entwurf;Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+U206;LTV-817C;1;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZD;Entwurf;Package_DIP:DIP-4_W7.62mm
+U206;LTV-817C;2;LB;Entwurf;Package_DIP:DIP-4_W7.62mm
+U206;LTV-817C;3;GND;Entwurf;Package_DIP:DIP-4_W7.62mm
+U206;LTV-817C;4;ZPOS;Entwurf;Package_DIP:DIP-4_W7.62mm
+U207;LTV-817C;1;LB;Entwurf;Package_DIP:DIP-4_W7.62mm
+U207;LTV-817C;2;/02   /   Hauptfreigabe   +   Netzsynchronisation/ZD;Entwurf;Package_DIP:DIP-4_W7.62mm
+U207;LTV-817C;3;GND;Entwurf;Package_DIP:DIP-4_W7.62mm
+U207;LTV-817C;4;ZNEG;Entwurf;Package_DIP:DIP-4_W7.62mm
+U308;MOC3083M;1;/03   /   Drei Lastkanäle   •   230 VAC/AHEAT;Entwurf;Package_DIP:DIP-6_W7.62mm
+U308;MOC3083M;2;/03   /   Drei Lastkanäle   •   230 VAC/KHEAT;Entwurf;Package_DIP:DIP-6_W7.62mm
+U308;MOC3083M;3;unconnected-(U308-NC-Pad3);Entwurf;Package_DIP:DIP-6_W7.62mm
+U308;MOC3083M;4;/03   /   Drei Lastkanäle   •   230 VAC/THEAT;Entwurf;Package_DIP:DIP-6_W7.62mm
+U308;MOC3083M;5;unconnected-(U308-NC-Pad5);Entwurf;Package_DIP:DIP-6_W7.62mm
+U308;MOC3083M;6;LA;Entwurf;Package_DIP:DIP-6_W7.62mm
+U309;MOC3083M;1;/03   /   Drei Lastkanäle   •   230 VAC/AVALVE;Entwurf;Package_DIP:DIP-6_W7.62mm
+U309;MOC3083M;2;/03   /   Drei Lastkanäle   •   230 VAC/KVALVE;Entwurf;Package_DIP:DIP-6_W7.62mm
+U309;MOC3083M;3;unconnected-(U309-NC-Pad3);Entwurf;Package_DIP:DIP-6_W7.62mm
+U309;MOC3083M;4;/03   /   Drei Lastkanäle   •   230 VAC/TVALVE;Entwurf;Package_DIP:DIP-6_W7.62mm
+U309;MOC3083M;5;unconnected-(U309-NC-Pad5);Entwurf;Package_DIP:DIP-6_W7.62mm
+U309;MOC3083M;6;LA;Entwurf;Package_DIP:DIP-6_W7.62mm
+U310;MOC3083M;1;/03   /   Drei Lastkanäle   •   230 VAC/APUMP;Entwurf;Package_DIP:DIP-6_W7.62mm
+U310;MOC3083M;2;/03   /   Drei Lastkanäle   •   230 VAC/KPUMP;Entwurf;Package_DIP:DIP-6_W7.62mm
+U310;MOC3083M;3;unconnected-(U310-NC-Pad3);Entwurf;Package_DIP:DIP-6_W7.62mm
+U310;MOC3083M;4;/03   /   Drei Lastkanäle   •   230 VAC/TPUMP;Entwurf;Package_DIP:DIP-6_W7.62mm
+U310;MOC3083M;5;unconnected-(U310-NC-Pad5);Entwurf;Package_DIP:DIP-6_W7.62mm
+U310;MOC3083M;6;LA;Entwurf;Package_DIP:DIP-6_W7.62mm
+U411;HX711 / 80 SPS;1;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;2;unconnected-(U411-BASE-Pad2);Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;3;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;4;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;5;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;6;/04   /   Tropfgitter   +   Sensorik/BGL;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;7;/04   /   Tropfgitter   +   Sensorik/ML;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;8;/04   /   Tropfgitter   +   Sensorik/PL;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;9;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;10;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;11;CL;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;12;DL;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;13;unconnected-(U411-XO-Pad13);Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;14;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;15;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U411;HX711 / 80 SPS;16;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;1;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;2;unconnected-(U412-BASE-Pad2);Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;3;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;4;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;5;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;6;/04   /   Tropfgitter   +   Sensorik/BGR;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;7;/04   /   Tropfgitter   +   Sensorik/MR;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;8;/04   /   Tropfgitter   +   Sensorik/PR;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;9;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;10;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;11;CR;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;12;DR;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;13;unconnected-(U412-XO-Pad13);Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;14;GND;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;15;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U412;HX711 / 80 SPS;16;V33;Entwurf;Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+U413;ADS1115;1;GND;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;2;unconnected-(U413-ALERT/RDY-Pad2);Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;3;GND;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;4;/04   /   Tropfgitter   +   Sensorik/PRESS;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;5;/04   /   Tropfgitter   +   Sensorik/NTC;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;6;/04   /   Tropfgitter   +   Sensorik/AUX1;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;7;/04   /   Tropfgitter   +   Sensorik/AUX2;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;8;V33;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;9;SDA;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U413;ADS1115;10;SCL;Entwurf;Package_SO:TSSOP-10_3x3mm_P0.5mm
+U514;MCP23017;1;/05   /   Bedienung   +   Zubehör/LED1;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;2;/05   /   Bedienung   +   Zubehör/LED2;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;3;/05   /   Bedienung   +   Zubehör/CUP;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;4;/05   /   Bedienung   +   Zubehör/FAN;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;5;/05   /   Bedienung   +   Zubehör/OUT1;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;6;/05   /   Bedienung   +   Zubehör/OUT2;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;7;/05   /   Bedienung   +   Zubehör/AUX_IN;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;8;unconnected-(U514-GPB7-Pad8);Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;9;V33;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;10;GND;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;11;unconnected-(U514-NC-Pad11);Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;12;SCL;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;13;SDA;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;14;unconnected-(U514-NC-Pad14);Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;15;GND;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;16;GND;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;17;GND;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;18;EN;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;19;unconnected-(U514-INTB-Pad19);Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;20;unconnected-(U514-INTA-Pad20);Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;21;/05   /   Bedienung   +   Zubehör/MAIN;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;22;/05   /   Bedienung   +   Zubehör/BREW;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;23;/05   /   Bedienung   +   Zubehör/WATER;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;24;/05   /   Bedienung   +   Zubehör/STEAM;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;25;/05   /   Bedienung   +   Zubehör/ENC_A;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;26;/05   /   Bedienung   +   Zubehör/ENC_B;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;27;/05   /   Bedienung   +   Zubehör/ENC_SW;Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U514;MCP23017;28;unconnected-(U514-GPA7-Pad28);Entwurf;Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+U601;TPS22917DBV;1;V5;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+U601;TPS22917DBV;2;GND;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+U601;TPS22917DBV;3;PG33;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+U601;TPS22917DBV;4;unconnected-(U601-CT-Pad4);Entwurf;Package_TO_SOT_SMD:SOT-23-6
+U601;TPS22917DBV;5;/06   /   USB-Service und Sensorversorgung/QOD5;Entwurf;Package_TO_SOT_SMD:SOT-23-6
+U601;TPS22917DBV;6;/06   /   USB-Service und Sensorversorgung/V5S;Entwurf;Package_TO_SOT_SMD:SOT-23-6
